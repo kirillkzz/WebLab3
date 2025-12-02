@@ -1,23 +1,57 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Web Labs Starter</title>
-</head>
-<body>
-  <header class="u-header">
-    <nav class="u-nav">
-      <a href="#" class="u-logo">MySite</a>
-      <ul class="u-menu">
-        <li><a href="#/home">Home</a></li>
-        <li><a href="#/list">List</a></li>
-        <li><a href="#/about">About</a></li>
-      </ul>
-    </nav>
-  </header>
-  <main id="app"></main>
-  <footer class="u-footer">© 2025</footer>
-  <script type="module" src="/src/js/main.js"></script>
-</body>
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Головна - D3M0SCH00L</title>
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <strong data-i18n="site.name">D3M0SCH00L</strong>
+        <p data-i18n="site.slogan">Майбутнє починається <span style="color: blue">сьогодні</span>!</p>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html" aria-current="page" data-i18n="nav.home">Головна</a></li>
+          <li><a href="programs.html" data-i18n="nav.programs">Програми навчання</a></li>
+          <li><a href="mentors.html" data-i18n="nav.mentors">Наші ментори</a></li> 
+          <li><a href="contacts.html" data-i18n="nav.contacts">Зв'язок з нами</a></li>
+        </ul>
+      </nav>
+      <button type="button" data-i18n="btn.profile">Мій профіль</button>
+    </header>
+    <main>
+      <section>
+        <h1 data-i18n="home.directions_title">Наші напрямки</h1>
+        
+        <div class="directions-grid">
+          <article>
+            <img src="https://placehold.co/300x200?text=Robotics" alt="Діти з роботом">
+            <h2 data-i18n="course.robotics">Robotics</h2>
+          </article>
+
+          <article>
+            <img src="https://placehold.co/300x200?text=Python" alt="Діти за комп'ютерами">
+            <h2 data-i18n="course.python">Python</h2>
+          </article>
+
+          <article>
+            <img src="https://placehold.co/300x200?text=Primary" alt="Дівчинка за ноутбуком">
+            <h2 data-i18n="course.primary">Primary</h2>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <address>
+        <p data-i18n="footer.address">вул. Дніпровська, 35</p>
+        <p data-i18n="footer.schedule">10:00 - 20:00, без вихідних</p>
+        <p>(098) 576 98 43</p>
+      </address>
+    </footer>
+    
+    <script type="module" src="/src/index.js"></script>
+  </body>
 </html>
