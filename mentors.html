@@ -7,7 +7,17 @@
   </head>
   <body>
     <header>
-       <nav>
+      <div class="logo-container">
+        <a href="index.html" class="logo-link">
+           <img src="/img/logo.png" alt="D3M0SCH00L Logo">
+        </a>
+        
+        <div class="logo-text">
+          <strong data-i18n="site.name">D3M0SCH00L</strong>
+        </div>
+      </div>
+
+      <nav>
         <ul>
           <li><a href="index.html" data-i18n="nav.home">Головна</a></li>
           <li><a href="programs.html" data-i18n="nav.programs">Програми навчання</a></li>
@@ -15,39 +25,98 @@
           <li><a href="contacts.html" data-i18n="nav.contacts">Зв'язок з нами</a></li>
         </ul>
       </nav>
+
+      <button type="button" class="btn-auth" data-i18n="btn.auth">👤 Авторизація</button>
     </header>
 
     <main>
       <h1 data-i18n="mentors.title">Наші ментори</h1>
-      <input type="search" placeholder="Знайти викладача..." data-i18n-placeholder="search.mentor">
+      
+      <form role="search" style="max-width: 600px; margin: 0 auto 40px;">
+        <input type="search" placeholder="Знайти викладача..." data-i18n-placeholder="search.mentor" style="width: 100%; padding: 15px; border-radius: 50px; border: 1px solid #ddd;">
+      </form>
 
-      <section>
+      <section class="directions-grid">
         <article>
-          <img src="https://placehold.co/100x100" alt="Фото Коваленко Андрій">
+          <!-- Файл має бути в public/img/kovalenko.jpg -->
+          <img src="/img/mentor_head.png" alt="Фото Коваленко Андрій" onerror="this.src='https://placehold.co/300x300?text=No+Photo'">
           <h3 data-i18n="mentor.kovalenko.name">Коваленко Андрій Вікторович</h3>
           <p><strong data-i18n="mentor.kovalenko.role">Head of Robotics</strong></p>
           <ul>
-            <li><span data-i18n="label.rating">Рейтинг</span>: 4.9</li>
+            <li><span data-i18n="label.rating">Рейтинг</span>: ⭐ 4.9</li>
             <li><span data-i18n="label.reviews">Відгуків</span>: 120</li>
             <li><span data-i18n="label.experience">Стаж</span>: 5 років</li>
           </ul>
         </article>
 
         <article>
-          <img src="https://placehold.co/100x100" alt="Фото Кравчук Олена">
+          <img src="/img/mentor_python.png" alt="Фото Кравчук Олена" onerror="this.src='https://placehold.co/300x300?text=No+Photo'">
           <h3 data-i18n="mentor.kravchuk.name">Кравчук Олена Петрівна</h3>
           <p><strong data-i18n="mentor.kravchuk.role">Python Developer</strong></p>
           <ul>
-            <li><span data-i18n="label.rating">Рейтинг</span>: 4.7</li>
+            <li><span data-i18n="label.rating">Рейтинг</span>: ⭐ 4.7</li>
             <li><span data-i18n="label.reviews">Відгуків</span>: 41</li>
             <li><span data-i18n="label.experience">Стаж</span>: 3 роки</li>
+          </ul>
+        </article>
+
+        <article>
+          <img src="/img/mentor_ld.png" alt="Фото Гончар Вікторія" onerror="this.src='https://placehold.co/300x300?text=No+Photo'">
+          <h3 data-i18n="mentor.honchar.name">Гончар Вікторія Миколаївна</h3>
+          <p><strong data-i18n="mentor.honchar.role">L&D Specialist</strong></p>
+          <ul>
+            <li><span data-i18n="label.rating">Рейтинг</span>: ⭐ 4.8</li>
+            <li><span data-i18n="label.reviews">Відгуків</span>: 43</li>
+            <li><span data-i18n="label.experience">Стаж</span>: 3 роки</li>
+          </ul>
+        </article>
+
+        <article>
+          <img src="/img/mentor_hr.png" alt="Фото Руденко Марія" onerror="this.src='https://placehold.co/300x300?text=No+Photo'">
+          <h3 data-i18n="mentor.rudenko.name">Руденко Марія Олександрівна</h3>
+          <p><strong data-i18n="mentor.rudenko.role">HR Manager</strong></p>
+          <ul>
+            <li><span data-i18n="label.rating">Рейтинг</span>: ⭐ 4.9</li>
+            <li><span data-i18n="label.reviews">Відгуків</span>: 101</li>
+            <li><span data-i18n="label.experience">Стаж</span>: 3 роки</li>
+          </ul>
+        </article>
+
+        <article>
+          <!-- Використовуємо універсальну картинку no-photo.png -->
+          <img src="/img/nophoto.png" alt="Немає фото" onerror="this.src='https://placehold.co/300x300?text=No+Photo'">
+          <h3 data-i18n="mentor.lysenko.name">Лисенко Максим Юрійович</h3>
+          <p><strong data-i18n="mentor.lysenko.role">Primary Assistant</strong></p>
+          <ul>
+            <li><span data-i18n="label.rating">Рейтинг</span>: ⭐ 4.7</li>
+            <li><span data-i18n="label.reviews">Відгуків</span>: 21</li>
+            <li><span data-i18n="label.experience">Стаж</span>: 2 роки</li>
+          </ul>
+        </article>
+
+        <!-- Ментор 6 (БЕЗ ФОТО - Заглушка) -->
+        <article>
+          <img src="/img/nophoto.png" alt="Немає фото" onerror="this.src='https://placehold.co/300x300?text=No+Photo'">
+          <h3 data-i18n="mentor.savchuk.name">Савчук Тарас Дмитрович</h3>
+          <p><strong data-i18n="mentor.savchuk.role">Robotics Assistant</strong></p>
+          <ul>
+            <li><span data-i18n="label.rating">Рейтинг</span>: ⭐ 5.0</li>
+            <li><span data-i18n="label.reviews">Відгуків</span>: 1</li>
+            <li><span data-i18n="label.experience">Стаж</span>: 1 рік</li>
           </ul>
         </article>
       </section>
     </main>
 
+    <!-- Правильний ФУТЕР (синій) -->
     <footer>
-       <address data-i18n="footer.short_contact">вул. Дніпровська, 35 | (098) 576 98 43</address>
+      <address>
+        <p data-i18n="footer.address">📍 вул. Дніпровська, 35</p>
+        <p data-i18n="footer.schedule">🕒 10:00 - 20:00, без вихідних</p>
+        <p>📞 (098) 576 98 43</p>
+      </address>
     </footer>
+
+    <script type="module" src="/src/js/main.js"></script>
   </body>
 </html>

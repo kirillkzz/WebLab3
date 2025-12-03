@@ -1,0 +1,45 @@
+@use "../abstracts/variables" as *;
+
+.mt-20 { margin-top: 20px; }
+.mb-20 { margin-bottom: 20px; }
+.mb-40 { margin-bottom: 40px; }
+
+.text-center { text-align: center; }
+.text-right { text-align: right; }
+
+.d-none { display: none !important; }
+.d-block { display: block !important; }
+
+.hidden-mobile {
+    @media (max-width: 768px) {
+        display: none !important;
+    }
+}
+
+.hidden-desktop {
+    @media (min-width: 769px) {
+        display: none !important;
+    }
+}
+
+@media print {
+    header, footer, .btn-primary, .btn-auth, form[role="search"] {
+        display: none !important;
+    }
+
+    body {
+        background-color: white !important;
+        color: black !important;
+    }
+
+    article {
+        border: 1px solid #ccc;
+        box-shadow: none !important;
+        page-break-inside: avoid;
+    }
+
+    a[href]::after {
+        content: " (" attr(href) ")";
+        font-size: 0.8em;
+    }
+}

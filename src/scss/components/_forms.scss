@@ -1,0 +1,32 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/functions" as *;
+
+input[type="text"],
+input[type="email"],
+input[type="search"],
+textarea {
+    width: 100%;
+    padding: rem(12) rem(16);
+    border: 2px solid #ddd;
+    border-radius: rem(8);
+    font-family: $font-main;
+    font-size: rem(16);
+    transition: border-color 0.3s ease;
+    margin-bottom: rem(16);
+    &:focus {
+    outline: none;
+    border-color: $color-primary;
+  }
+}
+
+label {
+    display: block;
+    margin-bottom: rem(8);
+    font-weight: bold;
+    color: $color-text-main;
+}
+
+input[type="search"] {
+    border-radius: rem(50);
+    padding-left: rem(20);
+}

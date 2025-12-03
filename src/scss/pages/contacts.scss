@@ -1,0 +1,70 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/functions" as *;
+
+.contacts-page {
+  .contact-card {
+    text-align: left;
+    
+    .card-content {
+      align-items: flex-start;
+    }
+
+    h2, h3 {
+      text-align: left;
+      margin-left: 0;
+      color: $color-primary;
+    }
+
+    p {
+      text-align: left;
+      padding: 0;
+      margin-bottom: rem(10);
+    }
+
+    .socials {
+      background-color: #f9f9f9;
+      padding: rem(15);
+      border-radius: rem(8);
+      width: 100%;
+      margin: rem(10) 0;
+
+      .icons {
+        display: flex;
+        flex-direction: column;
+        gap: rem(5);
+        margin: rem(10) 0;
+        font-weight: 500;
+      }
+      
+      .handle {
+        color: $color-primary;
+        font-weight: bold;
+      }
+    }
+
+    .map-img {
+      width: 100%;
+      height: rem(250);
+      object-fit: cover;
+      border-radius: rem(8);
+      border: 1px solid #ddd;
+    }
+
+    .contact-form {
+      width: 100%;
+      
+      input, textarea {
+        width: 100%;
+        margin-bottom: rem(15);
+        padding: rem(10);
+        border: 1px solid #ccc;
+        border-radius: rem(6);
+      }
+
+      button {
+        width: 100%;
+        margin-top: rem(10);
+      }
+    }
+  }
+}

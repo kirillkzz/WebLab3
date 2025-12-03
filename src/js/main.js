@@ -1,3 +1,4 @@
+import '../scss/main.scss';
 import "../styles/main.scss";
 import { Store } from "./core/store.js";
 import { api } from "./api/http.js";

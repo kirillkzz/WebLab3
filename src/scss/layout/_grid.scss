@@ -1,0 +1,33 @@
+@use "../abstracts/variables" as *;
+
+@mixin container {
+    max-width: $desktop;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+@mixin row-flex {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+main {
+  @include container;
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+.directions-grid {
+  @include row-flex;
+  justify-content: center;
+
+  article {
+    width: 100%;
+    
+    @media (min-width: 768px) {
+      width: calc(33.333% - 20px);
+    }
+  }
+}

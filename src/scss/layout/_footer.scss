@@ -1,0 +1,36 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+@use "../abstracts/functions" as *;
+
+footer {
+  background-color: $color-primary;
+  color: $color-text-light;
+  padding: 15px 20px;
+  margin-top: auto;
+
+  address {
+    font-style: normal;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+
+    p {
+      margin: 0;
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+  }
+
+  @media (max-width: 768px) {
+    address {
+      flex-direction: column;
+      gap: 15px;
+      text-align: center;
+    }
+  }
+}

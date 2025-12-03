@@ -1,0 +1,86 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+header {
+  background-color: $color-primary;
+  color: $color-text-light;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  .logo-container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .logo-link {
+    display: block;
+    
+    img {
+      width: 50px;
+      height: 50px;
+      object-fit: contain;
+      display: block;
+    }
+  }
+
+  .logo-box {
+    width: 50px;
+    height: 50px;
+    background-color: #0000aa; 
+    color: white;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .logo-text {
+    strong {
+      font-size: 22px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: white; 
+    }
+    p {
+      font-size: 10px;
+      line-height: 1.2;
+      color: white;
+      
+      .highlight { color: $color-accent; } 
+      .highlight-green { color: $color-accent; }
+    }
+  }
+
+  nav {
+    ul {
+      display: flex;
+      gap: 30px;
+      
+      li a {
+        color: white;
+        font-weight: 500;
+        &:hover { text-decoration: underline; color: $color-accent; }
+      }
+    }
+    
+    @media (max-width: 900px) {
+      display: none;
+    }
+  }
+
+  .btn-auth {
+    background-color: $color-accent;
+    color: black;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    &:hover { background-color: white; }
+  }
+}

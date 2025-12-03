@@ -5,12 +5,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Головна - D3M0SCH00L</title>
   </head>
-  <body>
+  <body class="home-page">
     <header>
-      <div class="logo">
-        <strong data-i18n="site.name">D3M0SCH00L</strong>
-        <p data-i18n="site.slogan">Майбутнє починається <span style="color: blue">сьогодні</span>!</p>
+      <div class="logo-container">
+        <a href="index.html" class="logo-link">
+           <img src="/img/logo.png" alt="D3M0SCH00L Logo">
+        </a>
+        
+        <div class="logo-text">
+          <strong data-i18n="site.name">D3M0SCH00L</strong>
+          <p data-i18n="site.slogan">
+            Майбутнє починається <span class="highlight">сьогодні!</span><br>
+            <span class="sub-slogan">Майбутнє починається <span class="highlight-green">з нас!</span></span>
+          </p>
+        </div>
       </div>
+
       <nav>
         <ul>
           <li><a href="index.html" aria-current="page" data-i18n="nav.home">Головна</a></li>
@@ -19,26 +29,33 @@
           <li><a href="contacts.html" data-i18n="nav.contacts">Зв'язок з нами</a></li>
         </ul>
       </nav>
-      <button type="button" data-i18n="btn.profile">Мій профіль</button>
+
+      <button type="button" class="btn-auth" data-i18n="btn.auth">
+        👤 Авторизація
+      </button>
     </header>
+
     <main>
       <section>
         <h1 data-i18n="home.directions_title">Наші напрямки</h1>
         
         <div class="directions-grid">
           <article>
-            <img src="https://placehold.co/300x200?text=Robotics" alt="Діти з роботом">
+            <img src="/img/robotics.png" alt="Robotics">
             <h2 data-i18n="course.robotics">Robotics</h2>
+            <a href="#" class="btn-primary">Записатись на урок</a>
           </article>
 
           <article>
-            <img src="https://placehold.co/300x200?text=Python" alt="Діти за комп'ютерами">
+            <img src="/img/python.png" alt="Python">
             <h2 data-i18n="course.python">Python</h2>
+            <a href="#" class="btn-primary">Записатись на урок</a>
           </article>
 
           <article>
-            <img src="https://placehold.co/300x200?text=Primary" alt="Дівчинка за ноутбуком">
+            <img src="/img/primary.png" alt="Primary">
             <h2 data-i18n="course.primary">Primary</h2>
+            <a href="#" class="btn-primary">Записатись на урок</a>
           </article>
         </div>
       </section>
@@ -46,12 +63,12 @@
 
     <footer>
       <address>
-        <p data-i18n="footer.address">вул. Дніпровська, 35</p>
-        <p data-i18n="footer.schedule">10:00 - 20:00, без вихідних</p>
-        <p>(098) 576 98 43</p>
+        <p data-i18n="footer.address">📍 вул. Дніпровська, 35</p>
+        <p data-i18n="footer.schedule">🕒 10:00 - 20:00, без вихідних</p>
+        <p>📞 (098) 576 98 43</p>
       </address>
     </footer>
     
-    <script type="module" src="/src/index.js"></script>
+    <script type="module" src="/src/js/main.js"></script>
   </body>
 </html>

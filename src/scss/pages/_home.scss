@@ -1,0 +1,66 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/functions" as *;
+
+.home-page {
+  .directions-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+
+    article {
+      flex: 1 1 300px; 
+      max-width: 400px;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background: #fff;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.05); 
+
+      img {
+        width: 100%;
+        height: 280px;
+        object-fit: cover;
+        object-position: top center;
+        margin-bottom: 15px;
+      }
+
+      h2 {
+        color: $color-primary;
+        font-size: 24px;
+        font-weight: bold;
+        margin-top: 0;
+        margin-bottom: 10px;
+        text-align: center;
+      }
+
+      .btn-primary {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        
+        background-color: $color-primary;
+        color: white;
+        padding: 12px 0;
+        width: 80%;
+        margin: 0 auto 20px;
+        
+        border-radius: 30px;
+        font-size: 16px;
+        font-weight: 600;
+        text-decoration: none;
+        
+        transition: background-color 0.3s ease, transform 0.2s ease;
+
+        &:hover {
+          background-color: darken($color-primary, 10%);
+          transform: translateY(-2px);
+        }
+      }
+    }
+  }
+}
