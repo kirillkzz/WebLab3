@@ -16,6 +16,25 @@ Connection with main.scss.
 12 points:
 — Custom grid mixin: row-flex and column logic in _grid.scss.
 
+How start my project?
+1. Make sure you have:
+— Node.js and Git
+
+2. Open a terminal and run the commands:
+
+  #1. Clone the repository
+    git clone ...
+  
+  #2. Go to the project folder
+    cd WebLab3
+
+  #3. Install dependencies
+    npm install
+
+3. Run Dev Server/Build the project
+  npm run dev:vite
+  npm run build
+    
 Key Achievements:
 ## Academic honesty / AI usage
 - Keep a weekly **DEVLOG.md** and **Prompts.md** if AI was used.
